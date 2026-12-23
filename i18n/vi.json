@@ -646,5 +646,7 @@
 "読み取った文字を、氏名・学籍番号などの行を除いてClaudeに送ります。": "Chữ đọc được sẽ gửi cho Claude sau khi bỏ các dòng như họ tên, mã sinh viên.",
 "画像がそのままClaudeに送られます（氏名なども含みます）。": "Ảnh được gửi nguyên trạng cho Claude (gồm cả họ tên).",
 "あなたのClaudeの利用枠を使います。": "Thao tác này dùng hạn mức Claude của bạn.",
-"この月": "Tháng này"
+"この月": "Tháng này",
+"ファイルの中身が空です。": "Tệp trống.",
+"端末に保存（ダウンロード）してから、もう一度選んでください。": "Hãy lưu (tải) về máy rồi chọn lại."
 }

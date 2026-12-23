@@ -646,5 +646,7 @@
 "読み取った文字を、氏名・学籍番号などの行を除いてClaudeに送ります。": "The text is sent to Claude without lines such as name and student ID.",
 "画像がそのままClaudeに送られます（氏名なども含みます）。": "The image is sent to Claude as it is, including any name on it.",
 "あなたのClaudeの利用枠を使います。": "It uses your own Claude usage.",
-"この月": "This month"
+"この月": "This month",
+"ファイルの中身が空です。": "The file is empty.",
+"端末に保存（ダウンロード）してから、もう一度選んでください。": "Save (download) it to your device, then choose it again."
 }
