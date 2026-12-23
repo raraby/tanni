@@ -648,5 +648,16 @@
 "あなたのClaudeの利用枠を使います。": "It uses your own Claude usage.",
 "この月": "This month",
 "ファイルの中身が空です。": "The file is empty.",
-"端末に保存（ダウンロード）してから、もう一度選んでください。": "Save (download) it to your device, then choose it again."
+"端末に保存（ダウンロード）してから、もう一度選んでください。": "Save (download) it to your device, then choose it again.",
+"区分が未選択の#件は「*」に入ります。": "# without a category will go into “*”.",
+"区分が未選択の#件は「区分なし」で入ります。": "# will be added without a category.",
+"区分はあとから科目の画面でまとめて変えられます。": "You can change categories together later on the Courses screen.",
+"成績がまだ無い #件も「履修中」で追加": "Also add # without grades as “In progress”",
+"#件を「履修中」で下の一覧に足しました。": "Added # to the list below as “In progress”.",
+"「反映」を押すと登録されます。": "Press Apply to save them.",
+"#件とも、もう登録されています。": "All # are already saved.",
+"「履修中」で新しく追加": "New, as “In progress”",
+"区分をまとめて変更": "Change category",
+"変更後の区分": "New category",
+"#科目の区分を「*」にしました": "Set category of # courses to “*”"
 }
