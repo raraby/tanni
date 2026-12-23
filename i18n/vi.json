@@ -698,5 +698,21 @@
 "ここでは成績表の画像を読み取れません。": "Không đọc được ảnh bảng điểm ở đây.",
 "時間割の画像なら「時間割のスクショから追加」を使ってください。": "Với ảnh thời khóa biểu, hãy dùng “Thêm từ ảnh chụp thời khóa biểu”.",
 "成績はPDFを使うか、成績のページの文字をコピーして下の欄に貼り付けてください。": "Với điểm, hãy dùng PDF hoặc sao chép chữ ở trang điểm rồi dán vào.",
-"「*」を追加しました": "Đã thêm “*”"
+"「*」を追加しました": "Đã thêm “*”",
+"＋ 新しい区分を作る…": "+ Tạo nhóm mới…",
+"新しい区分を作る": "Tạo nhóm mới",
+"区分の名前": "Tên nhóm",
+"卒業に必要な単位（わからなければ空欄）": "Tín chỉ cần để tốt nghiệp (bỏ trống nếu chưa rõ)",
+"あとから「卒業要件・設定」で変えられます。": "Bạn có thể đổi sau trong Yêu cầu tốt nghiệp & cài đặt.",
+"作る": "Tạo",
+"授業期間": "Thời gian học",
+"この期間の曜日に時間割の授業が入ります。": "Các lớp trong thời khóa biểu sẽ được xếp vào đúng thứ trong khoảng này.",
+"休み・みなし日は日付を押してピン留め": "Nhấn vào ngày để ghim ngày nghỉ hoặc ngày học bù",
+"授業期間は「4/8〜7/25」のように入れてください": "Nhập thời gian học theo dạng 4/8〜7/25",
+"授業期間は「4/8〜7/25」のように入れてください。": "Nhập thời gian học theo dạng 4/8〜7/25.",
+"#年度 前期の授業を * に入れました": "Đã xếp lớp học kỳ 1 năm # vào *",
+"#年度 後期の授業を * に入れました": "Đã xếp lớp học kỳ 2 năm # vào *",
+"カレンダーの * に、曜日に合わせて授業が入ります。": "Các lớp sẽ được xếp vào lịch theo đúng thứ: *.",
+"#年度 前期の授業期間を標準（*）に戻しました": "Học kỳ 1 năm # đã trở về mặc định (*)",
+"#年度 後期の授業期間を標準（*）に戻しました": "Học kỳ 2 năm # đã trở về mặc định (*)"
 }

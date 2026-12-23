@@ -698,5 +698,21 @@
 "ここでは成績表の画像を読み取れません。": "Transcript images can't be read here.",
 "時間割の画像なら「時間割のスクショから追加」を使ってください。": "For timetable images, use “Add from timetable screenshot”.",
 "成績はPDFを使うか、成績のページの文字をコピーして下の欄に貼り付けてください。": "For grades, use a PDF or copy the text of the grades page and paste it.",
-"「*」を追加しました": "Added “*”"
+"「*」を追加しました": "Added “*”",
+"＋ 新しい区分を作る…": "+ Create a new category…",
+"新しい区分を作る": "Create a new category",
+"区分の名前": "Category name",
+"卒業に必要な単位（わからなければ空欄）": "Credits required to graduate (blank if unsure)",
+"あとから「卒業要件・設定」で変えられます。": "You can change it later in Requirements & settings.",
+"作る": "Create",
+"授業期間": "Class dates",
+"この期間の曜日に時間割の授業が入ります。": "Your timetable's classes are placed on matching weekdays in these dates.",
+"休み・みなし日は日付を押してピン留め": "Tap a date to pin breaks or swapped days",
+"授業期間は「4/8〜7/25」のように入れてください": "Enter class dates like 4/8〜7/25",
+"授業期間は「4/8〜7/25」のように入れてください。": "Enter class dates like 4/8〜7/25.",
+"#年度 前期の授業を * に入れました": "Placed Spring AY# classes on *",
+"#年度 後期の授業を * に入れました": "Placed Fall AY# classes on *",
+"カレンダーの * に、曜日に合わせて授業が入ります。": "Classes will be placed on matching weekdays in the calendar: *.",
+"#年度 前期の授業期間を標準（*）に戻しました": "Spring AY# is back to the default (*)",
+"#年度 後期の授業期間を標準（*）に戻しました": "Fall AY# is back to the default (*)"
 }
